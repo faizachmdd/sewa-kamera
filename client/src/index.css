@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-dim: #ffdcc0;
+  --color-on-primary-fixed-variant: #a42a00;
+  --color-primary-fixed: #ffdbcc;
+  --color-tertiary-fixed-dim: #48d7f9;
+  --color-surface-container-highest: #ffdbcc;
+  --color-on-primary-fixed: #310b00;
+  --color-on-primary-container: #ffdbcc;
+  --color-on-surface: #041b3c;
+  --color-on-surface-variant: #434654;
+  --color-on-secondary: #ffffff;
+  --color-surface-bright: #f9f9ff;
+  --color-tertiary: #004b59;
+  --color-inverse-on-surface: #edf0ff;
+  --color-secondary-fixed: #e0e3e6;
+  --color-outline: #737685;
+  --color-secondary-container: #dde0e3;
+  --color-error: #ba1a1a;
+  --color-primary: #f26522;
+  --color-tertiary-container: #006477;
+  --color-surface-container-high: #e0e8ff;
+  --color-on-tertiary-fixed-variant: #004e5d;
+  --color-surface-variant: #ffdbcc;
+  --color-on-secondary-container: #5f6366;
+  --color-surface: #fff8f6;
+  --color-surface-container-low: #fff1eb;
+  --color-surface-tint: #f26522;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-tertiary-fixed: #afecff;
+  --color-primary-container: #f26522;
+  --color-secondary-fixed-dim: #c3c7ca;
+  --color-background: #fff8f6;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-container: #76e2ff;
+  --color-on-background: #041b3c;
+  --color-inverse-surface: #1d3052;
+  --color-on-secondary-fixed-variant: #43474a;
+  --color-outline-variant: #c3c6d6;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-secondary: #5b5f62;
+  --color-on-secondary-fixed: #181c1e;
+  --color-inverse-primary: #ffb596;
+  --color-surface-container: #ffede6;
+  --color-primary-fixed-dim: #ffb596;
+  --color-on-tertiary-fixed: #001f27;
+
+  --font-manrope: "Manrope", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --font-headline-xl: "Manrope", sans-serif;
+  --font-headline-lg: "Manrope", sans-serif;
+  --font-headline-md: "Manrope", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-label-md: "Inter", sans-serif;
+  --font-label-sm: "Inter", sans-serif;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-inter text-on-surface bg-background;
+  }
+  
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+@layer utilities {
+  .font-headline-xl {
+    font-family: var(--font-headline-xl);
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+  
+  .font-headline-lg {
+    font-family: var(--font-headline-lg);
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+  }
+  
+  .font-headline-md {
+    font-family: var(--font-headline-md);
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 600;
+  }
+  
+  .font-body-lg {
+    font-family: var(--font-body-lg);
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+  
+  .font-body-md {
+    font-family: var(--font-body-md);
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+  
+  .font-label-md {
+    font-family: var(--font-label-md);
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  
+  .font-label-sm {
+    font-family: var(--font-label-sm);
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+}
